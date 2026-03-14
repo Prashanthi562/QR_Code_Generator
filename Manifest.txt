@@ -1,0 +1,28 @@
+QR Code Generator Manifest
+
+Name: QR Code Generator
+Version: 1.0.0
+Description: A Python script that generates QR codes from user-provided URLs and saves them as PNG images.
+Author: Prasanthi Pakalapati 
+License: MIT
+
+Dependencies:
+  - qrcode >=6.1.0
+
+Scripts:
+  - Start: python Hands-On Assignment 2.py
+
+Files Included:
+  - Hands-On Assignment 2.py
+  - qr_code_output.png
+
+Repository:
+  - Type: git
+  - https://github.com/Prashanthi562/QR_Code_Generator.git
+
+Keywords:
+  - QR Code
+  - Python
+  - Generator
+  - URL
+
